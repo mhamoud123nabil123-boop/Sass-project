@@ -1,0 +1,117 @@
+// start slider
+.slider {
+  margin: 50px 0;
+  q {
+    margin-bottom: 20px;
+    display: block;
+    font-size: 20px;
+    font-style: italic;
+  }
+  text-align: center;
+  img {
+    max-width: 100%;
+  }
+  .bullets {
+    display: flex;
+    margin: 10px auto;
+    gap: 10px;
+    width: fit-content;
+    li {
+      width: 15px;
+      height: 15px;
+      background-color: $greyColor;
+      border: 2px solid #f6f6f6;
+      border-radius: 50%;
+      transition-duration: 0.3;
+      cursor: pointer;
+      &:hover,
+      &.active {
+        background-color: white;
+        border: 2px solid $greyColor;
+      }
+    }
+  }
+}
+// end slider
+
+// start services
+.services-boxs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  @media #{$maxMobile} {
+    display: block;
+    text-align: center;
+  }
+  .services-box {
+    @media #{$maxMobile} {
+      margin-bottom: 20px;
+    }
+    .head-service-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: auto;
+      @media #{$maxMobile} {
+        display: block;
+      }
+      i {
+        font-size: 25px;
+      }
+    }
+    p {
+      color: #777;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    a {
+      color: $redColor;
+      text-decoration: none;
+    }
+  }
+}
+// end services
+
+// start teams
+.boxs-team {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  @media #{$maxMobile} {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .box-team {
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    overflow: hidden;
+    img {
+      width: 100%;
+    }
+    h4 {
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+    p {
+      margin-top: 5px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: #777;
+    }
+    a {
+      color: $redColor;
+      text-decoration: none;
+    }
+  }
+}
+// end teams
+
+// start ispum
+.ispum-box {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  img {
+    max-width: 100%;
+  }
+}
+// end ispum

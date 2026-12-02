@@ -1,0 +1,30 @@
+// overlay
+@mixin overlay {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  @content;
+}
+// prefixiers
+@mixin prefixier($property, $value) {
+  @each $prefixier in $prefixiers {
+    -#{$prefixier}-#{$property}: $value;
+  }
+  #{$property}: $value;
+}
+
+// prefixier for  keyframes animation
+@mixin prefixierForKeyframesAnimation($nameAnimation) {
+  @-webkit-keyframes #{$nameAnimation} {
+    @content;
+  }
+  @-moz-keyframes #{$nameAnimation} {
+    @content;
+  }
+
+  @keyframes #{$nameAnimation} {
+    @content;
+  }
+}

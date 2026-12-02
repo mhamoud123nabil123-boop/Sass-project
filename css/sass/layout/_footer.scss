@@ -1,0 +1,74 @@
+footer {
+  margin-top: 35px;
+  background-color: $greyColor;
+  padding: 20px;
+  .boxs-footer {
+    display: grid;
+    @media #{$maxMobile} {
+      display: block;
+      text-align: center;
+    }
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    border-bottom: 1px solid #777;
+    .box-footer {
+      h3 {
+        font-weight: bold;
+      }
+      .box-one {
+        display: flex;
+        margin-bottom: 20px;
+        gap: 20px;
+        img {
+          width: 150px;
+        }
+        h4 {
+          color: $redColor;
+        }
+        p {
+          font-size: 14px;
+          line-height: 1.5;
+          color: #777;
+        }
+      }
+      .box-two {
+        color: #777;
+        div {
+          margin-bottom: 10px;
+        }
+        span {
+          display: block;
+        }
+      }
+      .box-three {
+        input,
+        textarea {
+          display: block;
+          margin-bottom: 10px;
+          border: none;
+          outline: none;
+          padding: 10px;
+          border-radius: 10px;
+        }
+        input:not([type="submit"]),
+        textarea {
+          width: 100%;
+        }
+        input[type="submit"] {
+          background-color: $redColor;
+          color: white;
+          cursor: pointer;
+        }
+        textarea {
+          resize: none;
+        }
+      }
+    }
+  }
+  .bottom-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #777;
+  }
+}
